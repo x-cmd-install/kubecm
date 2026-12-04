@@ -25,6 +25,13 @@
 - repo: homebrew
   srcname: kubecm
   visiblename: kubecm
+  version: 0.36.0
+  origversion: null
+  status: newest
+  summary: KubeConfig Manager
+- repo: homebrew
+  srcname: kubecm
+  visiblename: kubecm
   version: HEAD
   origversion: null
   status: rolling
@@ -40,13 +47,17 @@
     - github@une-pause-cafe.fr
   licenses:
     - Apache-2.0
-- repo: homebrew
+- repo: nix_stable_24_11
   srcname: kubecm
   visiblename: kubecm
-  version: 0.36.0
+  version: 0.32.0
   origversion: null
-  status: newest
-  summary: KubeConfig Manager
+  status: outdated
+  summary: Manage your kubeconfig more easily
+  maintainers:
+    - github@une-pause-cafe.fr
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_25_05
   srcname: kubecm
   visiblename: kubecm
@@ -83,7 +94,7 @@
     - sailord328@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: kubecm
   visiblename: kubecm
   version: 0.36.0
@@ -95,14 +106,15 @@
     - sailord328@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
+- repo: nix_unstable
   srcname: kubecm
   visiblename: kubecm
-  version: 0.32.0
+  version: 0.36.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Manage your kubeconfig more easily
   maintainers:
     - github@une-pause-cafe.fr
+    - sailord328@gmail.com
   licenses:
     - Apache-2.0
