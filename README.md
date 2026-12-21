@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 1 | 1 | 0 | 1 | 1 |
-| last60d | 2026-10-21 | 1 | 3 | 1 | 2 | 1 | 4 |
-| 90d | 2026-09-21 | 1 | 3 | 1 | 3 | 1 | 4 |
-| last180d | 2026-06-23 | 1 | 8 | 1 | 6 | 1 | 9 |
-| 360d | 2025-12-25 | 3 | 22 | 1 | 12 | 2 | 22 |
-| last720d | 2024-12-30 | 10 | 65 | 1 | 31 | 7 | 67 |
+| 30d | 2026-11-21 | 0 | 1 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-22 | 1 | 3 | 1 | 2 | 1 | 4 |
+| 90d | 2026-09-22 | 1 | 3 | 1 | 3 | 1 | 4 |
+| last180d | 2026-06-24 | 1 | 8 | 1 | 6 | 1 | 9 |
+| 360d | 2025-12-26 | 3 | 22 | 1 | 12 | 2 | 22 |
+| last720d | 2024-12-31 | 10 | 64 | 1 | 30 | 7 | 67 |
 
 ## Release assets
 
@@ -78,6 +78,15 @@ Lowest-scoring checks:
 | [kubecm_v0.36.0_Windows_i386.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.0/kubecm_v0.36.0_Windows_i386.tar.gz) | 14.5 MiB | `native/win/x64` |
 | [kubecm_v0.36.0_Windows_x86_64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.0/kubecm_v0.36.0_Windows_x86_64.tar.gz) | 15.3 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/kubecm). **5** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.36.0` | ✅ latest |
+| Nix unstable | `0.36.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kubecm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubecm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +96,4 @@ Install metadata for kubecm lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:57:31Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:22:11Z._
