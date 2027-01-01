@@ -14,11 +14,11 @@ x install kubecm
 
 ## Code insight
 
-Total: **12,849** lines of code across **92** files in the top 5 languages.
+Total: **12,951** lines of code across **92** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,630 | 512 | 1,451 | 79 |
+| Go | 11,732 | 516 | 1,457 | 79 |
 | JavaScript | 921 | 55 | 149 | 8 |
 | Makefile | 83 | 14 | 27 | 1 |
 | Sh | 83 | 5 | 15 | 2 |
@@ -42,41 +42,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.36.4` (2026-12-31)
+- **Latest**: `v0.36.5` (2026-12-31)
 - **Last commit**: 2026-12-31
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,150 · **Forks**: 115 · **Open issues**: 123 · **Contributors**: 35
+- **Stars**: 1,150 · **Forks**: 116 · **Open issues**: 123 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 412 · **Open PRs**: 0 · **Closed issues**: 104 · **Open issues**: 19 · **Commits**: 639
+- **Releases**: 95 · **Merged PRs**: 416 · **Open PRs**: 1 · **Closed issues**: 105 · **Open issues**: 18 · **Commits**: 643
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 4 | 21 | 0 | 0 | 0 | 21 |
-| last60d | 2026-11-01 | 5 | 24 | 0 | 2 | 0 | 25 |
-| 90d | 2026-10-02 | 5 | 24 | 0 | 3 | 0 | 25 |
-| last180d | 2026-07-04 | 5 | 29 | 0 | 6 | 0 | 30 |
-| 360d | 2026-01-05 | 7 | 43 | 0 | 12 | 1 | 43 |
-| last720d | 2025-01-10 | 13 | 82 | 0 | 30 | 5 | 84 |
+| 30d | 2026-12-02 | 5 | 25 | 1 | 0 | 0 | 25 |
+| last60d | 2026-11-02 | 6 | 28 | 1 | 2 | 0 | 29 |
+| 90d | 2026-10-03 | 6 | 28 | 1 | 3 | 0 | 29 |
+| last180d | 2026-07-05 | 6 | 33 | 1 | 6 | 0 | 34 |
+| 360d | 2026-01-06 | 8 | 47 | 1 | 12 | 1 | 47 |
+| last720d | 2025-01-11 | 14 | 86 | 1 | 30 | 5 | 86 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/sunny0826/kubecm/releases/download/v0.36.4/checksums.txt) | 707 B | `other` |
-| [kubecm_v0.36.4_Darwin_arm64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.4/kubecm_v0.36.4_Darwin_arm64.tar.gz) | 13.9 MiB | `native/darwin/arm64` |
-| [kubecm_v0.36.4_Darwin_x86_64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.4/kubecm_v0.36.4_Darwin_x86_64.tar.gz) | 15.2 MiB | `native/darwin/x64` |
-| [kubecm_v0.36.4_Linux_arm64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.4/kubecm_v0.36.4_Linux_arm64.tar.gz) | 13.2 MiB | `native/linux/arm64` |
-| [kubecm_v0.36.4_Linux_i386.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.4/kubecm_v0.36.4_Linux_i386.tar.gz) | 13.7 MiB | `native/linux/x86` |
-| [kubecm_v0.36.4_Linux_x86_64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.4/kubecm_v0.36.4_Linux_x86_64.tar.gz) | 14.9 MiB | `native/linux/x64` |
-| [kubecm_v0.36.4_Windows_i386.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.4/kubecm_v0.36.4_Windows_i386.tar.gz) | 14.5 MiB | `native/win/x64` |
-| [kubecm_v0.36.4_Windows_x86_64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.4/kubecm_v0.36.4_Windows_x86_64.tar.gz) | 15.3 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/sunny0826/kubecm/releases/download/v0.36.5/checksums.txt) | 707 B | `other` |
+| [kubecm_v0.36.5_Darwin_arm64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Darwin_arm64.tar.gz) | 13.9 MiB | `native/darwin/arm64` |
+| [kubecm_v0.36.5_Darwin_x86_64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Darwin_x86_64.tar.gz) | 15.2 MiB | `native/darwin/x64` |
+| [kubecm_v0.36.5_Linux_arm64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Linux_arm64.tar.gz) | 13.2 MiB | `native/linux/arm64` |
+| [kubecm_v0.36.5_Linux_i386.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Linux_i386.tar.gz) | 13.7 MiB | `native/linux/x86` |
+| [kubecm_v0.36.5_Linux_x86_64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Linux_x86_64.tar.gz) | 14.9 MiB | `native/linux/x64` |
+| [kubecm_v0.36.5_Windows_i386.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Windows_i386.tar.gz) | 14.5 MiB | `native/win/x64` |
+| [kubecm_v0.36.5_Windows_x86_64.tar.gz](https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Windows_x86_64.tar.gz) | 15.3 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for kubecm lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:05:42Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:54Z._
