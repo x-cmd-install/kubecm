@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 707,
       "digest": "sha256:74e7904888e01d1f1c06f5ae6a97dd196315d25df6a7e71d0998978d0f0376c1",
-      "download_count": 8,
+      "download_count": 29,
       "created_at": "2026-12-31T10:07:58Z",
       "updated_at": "2026-12-31T10:07:58Z",
       "browser_download_url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.5/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 14619485,
       "digest": "sha256:6cb3bdc302d383d095cdb459ea72404133908110f2e9b8f2e47ec5a41e009ae3",
-      "download_count": 10,
+      "download_count": 16,
       "created_at": "2026-12-31T10:07:56Z",
       "updated_at": "2026-12-31T10:07:58Z",
       "browser_download_url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 15940931,
       "digest": "sha256:20dfb9b82ba3b2c4e6e488edafef97f396d788ab1686a72756ce5bbc6797d337",
-      "download_count": 8,
+      "download_count": 12,
       "created_at": "2026-12-31T10:07:53Z",
       "updated_at": "2026-12-31T10:07:55Z",
       "browser_download_url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Darwin_x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 13861988,
       "digest": "sha256:d957ed2459376853cb5b5215d1bad9d7cffd2e318205231430f45e3f8eddc65c",
-      "download_count": 17,
+      "download_count": 29,
       "created_at": "2026-12-31T10:07:54Z",
       "updated_at": "2026-12-31T10:07:55Z",
       "browser_download_url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 15582489,
       "digest": "sha256:083d0d4a74170d85ea8c7430dffd3cc8ec061f005367173d4d4ea8d5948e0a7d",
-      "download_count": 37,
+      "download_count": 85,
       "created_at": "2026-12-31T10:07:53Z",
       "updated_at": "2026-12-31T10:08:10Z",
       "browser_download_url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Linux_x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 16064689,
       "digest": "sha256:a0b74c87066c19c719ab1672a7e6cece12645265607fd35cd8d44dd7f35d21bb",
-      "download_count": 10,
+      "download_count": 25,
       "created_at": "2026-12-31T10:07:56Z",
       "updated_at": "2026-12-31T10:08:11Z",
       "browser_download_url": "https://github.com/sunny0826/kubecm/releases/download/v0.36.5/kubecm_v0.36.5_Windows_x86_64.tar.gz"

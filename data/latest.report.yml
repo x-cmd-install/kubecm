@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.36.5"
   latestRelease: "v0.36.5"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:39:26Z
+  collectedAt: 2027-01-02T06:07:15Z
 timeline:
   created: 2019-07-23
   lastCommit: 2026-12-31
@@ -21,7 +21,7 @@ popularity:
   release: 95
   contributor: 36
   pullRequest: 1116
-  issue: 123
+  issue: 124
 language:
   Go: 383669
   Makefile: 3746
@@ -29,63 +29,63 @@ language:
 totalBytes: 389705
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 5
     mergedPR: 25
     openPR: 1
     closedIssue: 0
-    openIssue: 0
+    openIssue: 1
     commit: 25
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 6
     mergedPR: 28
     openPR: 1
     closedIssue: 2
-    openIssue: 0
+    openIssue: 1
     commit: 29
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 6
     mergedPR: 28
     openPR: 1
     closedIssue: 3
-    openIssue: 0
+    openIssue: 1
     commit: 29
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
     mergedPR: 33
     openPR: 1
     closedIssue: 6
-    openIssue: 0
+    openIssue: 1
     commit: 34
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 8
     mergedPR: 47
     openPR: 1
     closedIssue: 12
-    openIssue: 1
+    openIssue: 2
     commit: 47
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 14
     mergedPR: 86
     openPR: 1
     closedIssue: 30
-    openIssue: 5
+    openIssue: 6
     commit: 86
 total:
   release: 95
   mergedPR: 416
   openPR: 1
   closedIssue: 105
-  openIssue: 18
+  openIssue: 19
   commit: 643
 ---
 path: /home/runner/.x-repo/github.com/sunny0826/kubecm
-collectedAt: 2027-01-01T06:39:30Z
+collectedAt: 2027-01-02T06:07:17Z
 loc:
   Go:
     code: 11732
@@ -256,4 +256,4 @@ checks:
       - 'Info:   0 out of   8 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   7 out of  11 third-party GitHubAction dependencies pinned'
 ---
-{"id":505196095,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOC9JNaM4eHK4_","tag_name":"v0.36.5","target_commitish":"master","name":"kubecm-v0.36.5","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T09:59:43Z","updated_at":"2026-12-31T10:09:02Z","published_at":"2026-12-31T10:08:12Z","assets":[{"id":977309455,"node_id":"RA_kwDOC9JNaM46QI8P","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":707,"digest":"sha256:74e7904888e01d1f1c06f5ae6a97dd196315d25df6a7e71d0998978d0f0376c1","download_count":8,"created_at":"2026-12-31T10:07:58Z","updated_at":"2026-12-31T10:07:58Z"},{"id":977309335,"node_id":"RA_kwDOC9JNaM46QI6X","name":"kubecm_v0.36.5_Darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":14619485,"digest":"sha256:6cb3bdc302d383d095cdb459ea72404133908110f2e9b8f2e47ec5a41e009ae3","download_count":10,"created_at":"2026-12-31T10:07:56Z","updated_at":"2026-12-31T10:07:58Z"},{"id":977309177,"node_id":"RA_kwDOC9JNaM46QI35","name":"kubecm_v0.36.5_Darwin_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":15940931,"digest":"sha256:20dfb9b82ba3b2c4e6e488edafef97f396d788ab1686a72756ce5bbc6797d337","download_count":8,"created_at":"2026-12-31T10:07:53Z","updated_at":"2026-12-31T10:07:55Z"},{"id":977309183,"node_id":"RA_kwDOC9JNaM46QI3_","name":"kubecm_v0.36.5_Linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":13861988,"digest":"sha256:d957ed2459376853cb5b5215d1bad9d7cffd2e318205231430f45e3f8eddc65c","download_count":17,"created_at":"2026-12-31T10:07:54Z","updated_at":"2026-12-31T10:07:55Z"},{"id":977309172,"node_id":"RA_kwDOC9JNaM46QI30","name":"kubecm_v0.36.5_Linux_i386.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":14410536,"digest":"sha256:51ffd75e0138616985877aa28b5d19ecd1ffe973c73833b8dec8b590e5a0229d","download_count":5,"created_at":"2026-12-31T10:07:53Z","updated_at":"2026-12-31T10:07:55Z"},{"id":977309174,"node_id":"RA_kwDOC9JNaM46QI32","name":"kubecm_v0.36.5_Linux_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":15582489,"digest":"sha256:083d0d4a74170d85ea8c7430dffd3cc8ec061f005367173d4d4ea8d5948e0a7d","download_count":37,"created_at":"2026-12-31T10:07:53Z","updated_at":"2026-12-31T10:08:10Z"},{"id":977309322,"node_id":"RA_kwDOC9JNaM46QI6K","name":"kubecm_v0.36.5_Windows_i386.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":15171389,"digest":"sha256:3e190730f3cf00d0b2fd625b323fb81c0ff2eb21af46344db505389815d44b12","download_count":6,"created_at":"2026-12-31T10:07:56Z","updated_at":"2026-12-31T10:07:57Z"},{"id":977309330,"node_id":"RA_kwDOC9JNaM46QI6S","name":"kubecm_v0.36.5_Windows_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":16064689,"digest":"sha256:a0b74c87066c19c719ab1672a7e6cece12645265607fd35cd8d44dd7f35d21bb","download_count":10,"created_at":"2026-12-31T10:07:56Z","updated_at":"2026-12-31T10:08:11Z"}],"body":"This patch fixes how `kubecm create` selects a cluster and how `kubecm alias` updates your shell profile.\n\n## Upgrade notes\n\n- If you previously ran `kubecm create --context-name` with a non-current context, check the cluster that was current at the time for unintended CertificateSigningRequests and RoleBindings. Verify the server in any generated kubeconfig before using it. Upgrading does not change existing resources or files.\n- If a previous `kubecm alias` run joined the `source ~/.kubecm` command to the preceding line in `~/.zshrc` or `~/.bash_profile`, move the entire KubeCM source statement onto its own line.\n\n## Bug fixes\n\n- `kubecm create --context-name` sends API requests to the selected context’s cluster. The generated kubeconfig uses the cluster referenced by the context even when their names differ. [#1240](https://github.com/sunny0826/kubecm/pull/1240)\n- `kubecm alias` starts the source statement on a new line even when the shell profile has no trailing newline. [#1241](https://github.com/sunny0826/kubecm/pull/1241)\n\n## Docs\n\n- Document how to disclose AI assistance, report test results, and review contributions. [#1242](https://github.com/sunny0826/kubecm/pull/1242)\n\n## Contributors\n\nThanks to @kamalbuilds for both fixes and their regression tests ([#1240](https://github.com/sunny0826/kubecm/pull/1240), [#1241](https://github.com/sunny0826/kubecm/pull/1241)) and @sunny0826 for the contribution guidelines ([#1242](https://github.com/sunny0826/kubecm/pull/1242)). The contributor list now credits @kamalbuilds for code and tests ([#1243](https://github.com/sunny0826/kubecm/pull/1243)).\n\n**Full changelog** · https://github.com/sunny0826/kubecm/compare/v0.36.4...v0.36.5\n","mentions_count":2}
+{"id":505196095,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOC9JNaM4eHK4_","tag_name":"v0.36.5","target_commitish":"master","name":"kubecm-v0.36.5","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T09:59:43Z","updated_at":"2026-12-31T10:09:02Z","published_at":"2026-12-31T10:08:12Z","assets":[{"id":977309455,"node_id":"RA_kwDOC9JNaM46QI8P","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":707,"digest":"sha256:74e7904888e01d1f1c06f5ae6a97dd196315d25df6a7e71d0998978d0f0376c1","download_count":29,"created_at":"2026-12-31T10:07:58Z","updated_at":"2026-12-31T10:07:58Z"},{"id":977309335,"node_id":"RA_kwDOC9JNaM46QI6X","name":"kubecm_v0.36.5_Darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":14619485,"digest":"sha256:6cb3bdc302d383d095cdb459ea72404133908110f2e9b8f2e47ec5a41e009ae3","download_count":16,"created_at":"2026-12-31T10:07:56Z","updated_at":"2026-12-31T10:07:58Z"},{"id":977309177,"node_id":"RA_kwDOC9JNaM46QI35","name":"kubecm_v0.36.5_Darwin_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":15940931,"digest":"sha256:20dfb9b82ba3b2c4e6e488edafef97f396d788ab1686a72756ce5bbc6797d337","download_count":12,"created_at":"2026-12-31T10:07:53Z","updated_at":"2026-12-31T10:07:55Z"},{"id":977309183,"node_id":"RA_kwDOC9JNaM46QI3_","name":"kubecm_v0.36.5_Linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":13861988,"digest":"sha256:d957ed2459376853cb5b5215d1bad9d7cffd2e318205231430f45e3f8eddc65c","download_count":29,"created_at":"2026-12-31T10:07:54Z","updated_at":"2026-12-31T10:07:55Z"},{"id":977309172,"node_id":"RA_kwDOC9JNaM46QI30","name":"kubecm_v0.36.5_Linux_i386.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":14410536,"digest":"sha256:51ffd75e0138616985877aa28b5d19ecd1ffe973c73833b8dec8b590e5a0229d","download_count":5,"created_at":"2026-12-31T10:07:53Z","updated_at":"2026-12-31T10:07:55Z"},{"id":977309174,"node_id":"RA_kwDOC9JNaM46QI32","name":"kubecm_v0.36.5_Linux_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":15582489,"digest":"sha256:083d0d4a74170d85ea8c7430dffd3cc8ec061f005367173d4d4ea8d5948e0a7d","download_count":85,"created_at":"2026-12-31T10:07:53Z","updated_at":"2026-12-31T10:08:10Z"},{"id":977309322,"node_id":"RA_kwDOC9JNaM46QI6K","name":"kubecm_v0.36.5_Windows_i386.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":15171389,"digest":"sha256:3e190730f3cf00d0b2fd625b323fb81c0ff2eb21af46344db505389815d44b12","download_count":6,"created_at":"2026-12-31T10:07:56Z","updated_at":"2026-12-31T10:07:57Z"},{"id":977309330,"node_id":"RA_kwDOC9JNaM46QI6S","name":"kubecm_v0.36.5_Windows_x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":16064689,"digest":"sha256:a0b74c87066c19c719ab1672a7e6cece12645265607fd35cd8d44dd7f35d21bb","download_count":25,"created_at":"2026-12-31T10:07:56Z","updated_at":"2026-12-31T10:08:11Z"}],"body":"This patch fixes how `kubecm create` selects a cluster and how `kubecm alias` updates your shell profile.\n\n## Upgrade notes\n\n- If you previously ran `kubecm create --context-name` with a non-current context, check the cluster that was current at the time for unintended CertificateSigningRequests and RoleBindings. Verify the server in any generated kubeconfig before using it. Upgrading does not change existing resources or files.\n- If a previous `kubecm alias` run joined the `source ~/.kubecm` command to the preceding line in `~/.zshrc` or `~/.bash_profile`, move the entire KubeCM source statement onto its own line.\n\n## Bug fixes\n\n- `kubecm create --context-name` sends API requests to the selected context’s cluster. The generated kubeconfig uses the cluster referenced by the context even when their names differ. [#1240](https://github.com/sunny0826/kubecm/pull/1240)\n- `kubecm alias` starts the source statement on a new line even when the shell profile has no trailing newline. [#1241](https://github.com/sunny0826/kubecm/pull/1241)\n\n## Docs\n\n- Document how to disclose AI assistance, report test results, and review contributions. [#1242](https://github.com/sunny0826/kubecm/pull/1242)\n\n## Contributors\n\nThanks to @kamalbuilds for both fixes and their regression tests ([#1240](https://github.com/sunny0826/kubecm/pull/1240), [#1241](https://github.com/sunny0826/kubecm/pull/1241)) and @sunny0826 for the contribution guidelines ([#1242](https://github.com/sunny0826/kubecm/pull/1242)). The contributor list now credits @kamalbuilds for code and tests ([#1243](https://github.com/sunny0826/kubecm/pull/1243)).\n\n**Full changelog** · https://github.com/sunny0826/kubecm/compare/v0.36.4...v0.36.5\n","mentions_count":2}
