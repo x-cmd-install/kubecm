@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,150 · **Forks**: 116 · **Open issues**: 123 · **Contributors**: 36
+- **Stars**: 1,150 · **Forks**: 116 · **Open issues**: 124 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 95 · **Merged PRs**: 416 · **Open PRs**: 1 · **Closed issues**: 105 · **Open issues**: 18 · **Commits**: 643
+- **Releases**: 95 · **Merged PRs**: 416 · **Open PRs**: 1 · **Closed issues**: 105 · **Open issues**: 19 · **Commits**: 643
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 5 | 25 | 1 | 0 | 0 | 25 |
-| last60d | 2026-11-02 | 6 | 28 | 1 | 2 | 0 | 29 |
-| 90d | 2026-10-03 | 6 | 28 | 1 | 3 | 0 | 29 |
-| last180d | 2026-07-05 | 6 | 33 | 1 | 6 | 0 | 34 |
-| 360d | 2026-01-06 | 8 | 47 | 1 | 12 | 1 | 47 |
-| last720d | 2025-01-11 | 14 | 86 | 1 | 30 | 5 | 86 |
+| 30d | 2026-12-03 | 5 | 25 | 1 | 0 | 1 | 25 |
+| last60d | 2026-11-03 | 6 | 28 | 1 | 2 | 1 | 29 |
+| 90d | 2026-10-04 | 6 | 28 | 1 | 3 | 1 | 29 |
+| last180d | 2026-07-06 | 6 | 33 | 1 | 6 | 1 | 34 |
+| 360d | 2026-01-07 | 8 | 47 | 1 | 12 | 2 | 47 |
+| last720d | 2025-01-12 | 14 | 86 | 1 | 30 | 6 | 86 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for kubecm lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:54Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:07:40Z._
